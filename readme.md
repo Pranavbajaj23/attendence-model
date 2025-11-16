@@ -1,14 +1,23 @@
-📘 Student Performance Analysis & Modeling
+## 📘 Student Performance Analysis & Modeling
 
-This project analyzes the StudentsPerformance.csv dataset and builds a machine-learning model to predict student performance based on demographic and educational factors.
+This notebook analyzes StudentsPerformance.csv and builds a model to predict student performance from demographic and educational features.
 
-📂 Project Overview
+### 📂 Project Overview
+- Data loading & exploration
+    - Read StudentsPerformance.csv and inspect head/shape/descriptive stats
+- Data cleaning & preprocessing
+    - Handle missing values, encode categorical variables, compute mean score
+- Exploratory Data Analysis (EDA)
+    - Visualize distributions and relationships with seaborn/matplotlib
+- Modeling & evaluation
+    - Train/test split, train a classifier, and evaluate with confusion matrix and classification report
 
-The notebook performs:
-
-Data loading & exploration
-
-Reads the StudentsPerformance.csv dataset
+Example: load dataset
+```python
+import pandas as pd
+df = pd.read_csv("StudentsPerformance.csv")
+df.head()
+```
 
 Displays head, shape, and descriptive statistics
 
